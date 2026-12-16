@@ -1,4 +1,4 @@
-# Personalized Birthday Surprise for Yuvasri ❤️
+# Personalized  Surprise  ❤️
 
 An interactive, romantic, multi-screen birthday surprise web application built with **Python** and **Streamlit**, ready for **Streamlit Community Cloud** deployment.
 
