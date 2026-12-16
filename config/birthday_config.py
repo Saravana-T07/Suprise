@@ -8,8 +8,9 @@ and romantic messages without touching the application code.
 RECIPIENT_NAME = "Yuvasri"
 SECRET_PASSCODE = "0402"  # 4-digit passcode (default: 0402)
 
-# Birthday Date (YYYY-MM-DD format)
+# Birthday Date (YYYY-MM-DD format) & Timezone
 BIRTHDAY_DATE = "2026-12-19"
+BIRTHDAY_TIMEZONE = "Asia/Kolkata"
 
 # Screen 1: Welcome Screen
 WELCOME_TITLE = "A Special Surprise for Yuvasri ❤️"
