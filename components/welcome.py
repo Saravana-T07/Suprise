@@ -329,7 +329,7 @@ def _render_countdown() -> None:
 
             function renderCountdownStructure() {{
                 root.innerHTML =
-                    '<div class="status-caption">Something special is waiting for you, Yuvasri! ❤️</div>' +
+                    '<div class="status-caption">Something special is waiting for you, {RECIPIENT_NAME}! ❤️</div>' +
                     '<div class="countdown-grid">' +
                         '<div class="countdown-box"><div id="cdDays" class="countdown-num">00</div><div class="countdown-label">Days</div></div>' +
                         '<div class="countdown-box"><div id="cdHours" class="countdown-num">00</div><div class="countdown-label">Hours</div></div>' +
@@ -387,7 +387,7 @@ def _render_countdown() -> None:
                         root.innerHTML =
                             '<div class="after-card">' +
                                 '<div style="font-size:1.85rem; margin-bottom:4px;">🎂💖✨</div>' +
-                                '<div class="celebration-title" style="font-size:clamp(1.15rem, 3.6vw, 1.55rem);">The celebration continues! Happy Birthday, Yuvasri! ❤️</div>' +
+                                '<div class="celebration-title" style="font-size:clamp(1.15rem, 3.6vw, 1.55rem);">The celebration continues! Happy Birthday, {RECIPIENT_NAME}! ❤️</div>' +
                                 '<div class="celebration-sub">Every day with you is worth celebrating 💕</div>' +
                             '</div>';
                     }}

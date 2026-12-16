@@ -5,7 +5,7 @@ and romantic messages without touching the application code.
 """
 
 # Recipient & Security
-RECIPIENT_NAME = "Yuvasri"
+RECIPIENT_NAME = "Yuva"
 SECRET_PASSCODE = "0402"  # 4-digit passcode (default: 0402)
 
 # Birthday Date (YYYY-MM-DD format) & Timezone
@@ -13,7 +13,7 @@ BIRTHDAY_DATE = "2026-12-19"
 BIRTHDAY_TIMEZONE = "Asia/Kolkata"
 
 # Screen 1: Welcome Screen
-WELCOME_TITLE = "A Special Surprise for Yuvasri ❤️"
+WELCOME_TITLE = "A Special Surprise for Yuva ❤️"
 WELCOME_SUBTITLE = (
     "I crafted this little digital journey with all my heart, "
     "just to see you smile today."
@@ -26,7 +26,7 @@ PASSCODE_PROMPT = (
     "Enter the special 4-digit secret code to unlock your birthday surprises."
 )
 PASSCODE_ERROR_TEXT = "Hmm, that's not quite it, my love! Try again 💕"
-PASSCODE_SUCCESS_TEXT = "Unlocked with love! Welcome, Yuvasri ❤️"
+PASSCODE_SUCCESS_TEXT = "Unlocked with love! Welcome, Yuva ❤️"
 
 # Screen 3: Birthday Greeting
 GREETING_TITLE = "Happy Birthday, My Love! ❤️"
@@ -73,7 +73,7 @@ CANDLE_BLOWN_MESSAGE = (
 # Screen 7: Personalized Love Letter
 LETTER_TITLE = "A Letter From My Heart 💌"
 LETTER_PROMPT = "Tap the envelope to open your birthday letter."
-LOVE_LETTER_SALUTATION = "My Dearest Yuvasri,"
+LOVE_LETTER_SALUTATION = "My Dearest Yuva,"
 LOVE_LETTER_BODY = [
     (
         "Happiest birthday🎂 to the most beautiful person in the world.😚 "
@@ -94,7 +94,7 @@ LOVE_LETTER_SIGNATURE = "Forever yours,\nYour Director."
 # Screen 9: Final Gift Surprise
 FINAL_GIFT_TITLE = "One Last Surprise Waiting for You 🎁"
 FINAL_GIFT_PROMPT = "Tap the gift box to open your final birthday message!"
-FINAL_SURPRISE_MESSAGE = """Happy Birthday, Yuvasri! ❤️
+FINAL_SURPRISE_MESSAGE = """Happy Birthday, Yuva! ❤️
 
 You deserve all the happiness in this world😚.
 

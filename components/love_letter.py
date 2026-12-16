@@ -14,6 +14,7 @@ from config.birthday_config import (
     LOVE_LETTER_CLOSING_LINE,
     LOVE_LETTER_SALUTATION,
     LOVE_LETTER_SIGNATURE,
+    RECIPIENT_NAME,
 )
 from components.navigation import render_nav_buttons
 
@@ -109,7 +110,7 @@ def _render_envelope_visual(opened: bool) -> None:
     <body>
         <div class="env-box">
             <div class="env-body">
-                <div class="env-card">For Yuvasri ❤️</div>
+                <div class="env-card">For {RECIPIENT_NAME} ❤️</div>
             </div>
             <div class="env-flap"></div>
             <div class="env-seal">💌</div>

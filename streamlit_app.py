@@ -6,7 +6,7 @@ Built with Python & Streamlit, ready for Streamlit Community Cloud.
 import streamlit as st
 
 st.set_page_config(
-    page_title="A Special Surprise for Yuvasri ❤️",
+    page_title="A Special Surprise for Yuva ❤️",
     page_icon="🎂",
     layout="centered",
     initial_sidebar_state="collapsed",
