@@ -324,16 +324,66 @@ def inject_global_styles() -> None:
             }
         }
 
-        /* Gallery image framing (fits both landscape and portrait cleanly) */
-        div[data-testid="stImage"] img {
-            border-radius: 16px;
-            max-height: 520px;
-            width: auto !important;
+        /* Gallery image framing (centered & organized for both landscape and portrait) */
+        .gallery-card {
+            padding: 1.25rem 1.25rem 1.15rem 1.25rem;
+            text-align: center;
+        }
+        .gallery-stage {
+            width: 100%;
+            height: 460px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 241, 242, 0.75);
+            border: 1.5px solid rgba(251, 113, 133, 0.25);
+            border-radius: 18px;
+            padding: 0.65rem;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .gallery-stage img {
             max-width: 100%;
-            margin: 0 auto;
-            display: block;
+            max-height: 100%;
+            width: auto;
+            height: auto;
             object-fit: contain;
-            box-shadow: 0 8px 24px rgba(190, 18, 60, 0.12);
+            border-radius: 14px;
+            box-shadow: 0 10px 26px rgba(190, 18, 60, 0.16);
+            display: block;
+            margin: 0 auto;
+        }
+        .gallery-lightbox-card {
+            background: rgba(76, 5, 25, 0.94);
+            padding: 1.1rem;
+            border-radius: 22px;
+            border: 2px solid #fb7185;
+            margin: 0.5rem 0 1rem 0;
+            text-align: center;
+            box-shadow: 0 18px 40px rgba(76, 5, 25, 0.28);
+        }
+        .gallery-lightbox-stage {
+            width: 100%;
+            max-height: 72vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .gallery-lightbox-stage img {
+            max-width: 100%;
+            max-height: 70vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 14px;
+            display: block;
+            margin: 0 auto;
+        }
+        @media (max-width: 640px) {
+            .gallery-stage {
+                height: 360px;
+            }
         }
 
         /* Mobile responsiveness */
